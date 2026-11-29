@@ -213,7 +213,7 @@ class MainMenuState extends MusicBeatState
 		if (FlxG.mouse.overlaps(youtubeButton)) {
 			soundtrackTipText.visible = true;
 			if (FlxG.mouse.justPressed)
-				CoolUtil.browserLoad("https://www.youtube.com/playlist?list=PLAcLBNJyh0L8");
+				CoolUtil.browserLoad("https://exefnfost.itsoutchy.xyz/");
 		} else {
 			soundtrackTipText.visible = false;
 		}
