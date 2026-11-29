@@ -4,8 +4,8 @@ _Will you be able to help him?_
 <hr>
 
 > [!CAUTION]  
-> This mod contains themes of s\*\*\*\*\*e and depression, so play at your own risk.  
-> (do note that s\*\*\*\*\*e is only found in one freeplay song, and you get a warning in advance which you can use to exit back into freeplay)
+> This mod contains themes of sui\*\*\*e and depression, so play at your own risk.  
+> (do note that sui\*\*\*e is only found in one freeplay song, and you get a warning in advance which you can use to exit back into freeplay)
 
 Friday Night Funkin' mod based on the super happy robot guy who does NOT hate his life :D
 
