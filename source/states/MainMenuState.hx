@@ -45,6 +45,9 @@ class MainMenuState extends MusicBeatState
 	static var showOutdatedWarning:Bool = false;
 
 	var vignette:FlxSprite;
+
+	var youtubeButton:FlxSprite;
+	var soundtrackTipText:FlxText;
 	override function create()
 	{
 		super.create();
@@ -138,6 +141,24 @@ class MainMenuState extends MusicBeatState
 		vignette.scrollFactor.set();
 		add(vignette);
 
+		youtubeButton = new FlxSprite(0, 0).loadGraphic(Paths.image('youtube'));
+		//youtubeButton.setGraphicSize(0.6);
+		//youtubeButton.updateHitbox();
+		//youtubeButton.x = 0;
+		youtubeButton.y = FlxG.height - youtubeButton.height;
+		youtubeButton.antialiasing = ClientPrefs.data.antialiasing;
+		youtubeButton.scrollFactor.set();
+		add(youtubeButton);
+
+		soundtrackTipText = new FlxText(0, 0, 0, "View the soundtrack");
+		soundtrackTipText.updateHitbox();
+		//soundtrackTipText.screenCenter();
+		//soundtrackTipText.x -= soundtrackTipText.width;
+		//soundtrackTipText.y = FlxG.height - soundtrackTipText.height;
+		soundtrackTipText.setFormat(Paths.font(mainFont), 32, 0xff9595);
+		//soundtrackTipText.y = FlxG.height - soundtrackTipText.height;
+		soundtrackTipText.visible = false;
+		add(soundtrackTipText);
 		#if ACHIEVEMENTS_ALLOWED
 		// Unlocks "Freaky on a Friday Night" achievement if it's a Friday and between 18:00 PM and 23:59 PM
 		var leDate = Date.now();
@@ -188,6 +209,14 @@ class MainMenuState extends MusicBeatState
 		// 	FlxG.save.data.unlockedAIT = false;
 		// 	FlxG.save.flush();
 		// }
+		//var soundtrackTipText:FlxText
+		if (FlxG.mouse.overlaps(youtubeButton)) {
+			soundtrackTipText.visible = true;
+			if (FlxG.mouse.justPressed)
+				CoolUtil.browserLoad("https://www.youtube.com/playlist?list=PLAcLBNJyh0L8");
+		} else {
+			soundtrackTipText.visible = false;
+		}
 
 		if (!selectedSomethin)
 		{
