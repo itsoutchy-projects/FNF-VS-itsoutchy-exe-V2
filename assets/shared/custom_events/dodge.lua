@@ -6,7 +6,8 @@ local hasDodged = false;
 local dodgeTweenTime = 0.1;
 
 local dodgeSongs = {
-    "deleted"
+    "deleted",
+    "All It Takes"
 }
 
 local dodgeKey = "SPACE";
