@@ -516,7 +516,7 @@ class FreeplayState extends MusicBeatState
 		else if (controls.ACCEPT && !player.playingMusic)
 		{
 			persistentUpdate = false;
-			if (songs[curSelected].songName == "last breath") {
+			if (songs[curSelected].songName.contains("last breath")) {
 				var trigger:TriggerWarningSubState = new TriggerWarningSubState(songs[curSelected].songName, this);
 				openSubState(trigger);
 			} else {
