@@ -1,0 +1,59 @@
+{ "frames": {
+   "beat0000": {
+    "frame": { "x": 0, "y": 0, "w": 592, "h": 872 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 592, "h": 872 },
+    "sourceSize": { "w": 592, "h": 872 },
+    "duration": 100
+   },
+   "beat0001": {
+    "frame": { "x": 592, "y": 0, "w": 592, "h": 872 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 592, "h": 872 },
+    "sourceSize": { "w": 592, "h": 872 },
+    "duration": 100
+   },
+   "beat0002": {
+    "frame": { "x": 1184, "y": 0, "w": 592, "h": 872 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 592, "h": 872 },
+    "sourceSize": { "w": 592, "h": 872 },
+    "duration": 100
+   },
+   "beat0003": {
+    "frame": { "x": 1776, "y": 0, "w": 592, "h": 872 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 592, "h": 872 },
+    "sourceSize": { "w": 592, "h": 872 },
+    "duration": 100
+   },
+   "beat0004": {
+    "frame": { "x": 2368, "y": 0, "w": 592, "h": 872 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 592, "h": 872 },
+    "sourceSize": { "w": 592, "h": 872 },
+    "duration": 100
+   }
+ },
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.3-x64",
+  "image": "ice heart.png",
+  "format": "RGBA8888",
+  "size": { "w": 2960, "h": 872 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "beat", "from": 0, "to": 4, "direction": "forward", "color": "#000000ff" }
+  ],
+  "layers": [
+   { "name": "Layer", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}
