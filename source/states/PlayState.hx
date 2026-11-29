@@ -2546,10 +2546,14 @@ class PlayState extends MusicBeatState
 						if (!FlxG.save.data.unlockedAIT)
 							aitJustUnlocked = checkUnlockedAIT();
 					}
-					if (!aitJustUnlocked)
+					if (!aitJustUnlocked) {
+						// if (WeekData.weeksLoaded[WeekData.weeksList[storyWeek]].weekName == "Cold Heart") {
+						// 	MusicBeatState.switchState(new CompletedMainStoryState());
+						// }
 						MusicBeatState.switchState(new StoryMenuState());
-					else
+					} else {
 						MusicBeatState.switchState(new AITUnlockedState(false));
+					}
 					changedDifficulty = false;
 				}
 				else
