@@ -3,6 +3,8 @@ local middlescrollTweenDuration = 0.3;
 local durationTween = middlescrollTweenDuration;
 local tweenEase = "sineInOut";
 
+local currMiddleScroll = middlescroll;
+
 local defaultOppArrPos = {
     defaultOpponentStrumX0,
     defaultOpponentStrumX1,
@@ -52,16 +54,17 @@ end
 
 function changeMiddlescroll(onoff)
     local final = onoff;
-    if (onoff == 0 or onoff == "0") and not middlescroll then
+    if (onoff == 0 or onoff == "0") and not currMiddleScroll then
         final = 1;
     else
-        if (onoff == 1 or onoff == "1") and middlescroll then
+        if (onoff == 1 or onoff == "1") and currMiddleScroll then
             final = 0;
         end
     end
     debugPrint(final);
     if final == 0 or final == "0" then
             -- off
+            currMiddleScroll = false;
             middlescrollchanged = false;
             -- Credit to Draconic-Hybrid on Github
             -- (oml wth was wrong with my code)
@@ -81,6 +84,8 @@ function changeMiddlescroll(onoff)
             end
     end
     if final == 1 or final == "1" then
+        -- on
+        currMiddleScroll = true;
         for i = 0, getProperty('opponentStrums.length') do
             --setPropertyFromGroup('opponentStrums', i, 'x', getStrumDefaultX(getProperty('opponentStrums.length') + i) - 320);
             noteTweenX("opponentStrumsMiddleScrollOn"..i, i, getStrumDefaultX(getProperty('opponentStrums.length') + i) - 320, durationTween);
